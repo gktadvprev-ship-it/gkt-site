@@ -123,14 +123,14 @@ picture.foto{display:block}picture.foto img{display:block;width:100%;height:auto
 .brand .deus{font:600 11.5px/1 Inter,system-ui,sans-serif;font-style:normal;text-transform:uppercase;letter-spacing:.22em;color:#e6ebf0}
 /* logo completo centralizado */
 .marca{background:var(--navy);padding:34px 24px 30px;border-bottom:1px solid #22385c}
-.marca a{display:flex;align-items:center;justify-content:center;gap:clamp(22px,4vw,56px);max-width:1100px;margin:0 auto;color:#eef3f8;text-decoration:none;font-family:Montserrat,Inter,system-ui,sans-serif;text-transform:uppercase}
+.marca a{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;row-gap:0;column-gap:clamp(22px,4vw,56px);max-width:1100px;margin:0 auto;color:#eef3f8;text-decoration:none;font-family:Montserrat,Inter,system-ui,sans-serif;text-transform:uppercase}
 .marca .m-logo{height:clamp(120px,15vw,190px);width:auto;flex:0 0 auto}
-.marca .m-txt{display:flex;flex-direction:column;align-items:flex-start;text-align:left;padding-left:clamp(22px,4vw,56px);border-left:1px solid rgba(230,235,240,.35)}
-.marca .m-deus{font-size:12px;font-weight:700;letter-spacing:.26em;margin-bottom:12px;color:#e6ebf0}
+.marca .m-txt{display:flex;flex-direction:column;align-items:center;text-align:center;padding-left:clamp(22px,4vw,56px);border-left:1px solid rgba(230,235,240,.35)}
+.marca .m-deus{flex:0 0 100%;text-align:center;font-size:13px;font-weight:700;letter-spacing:.3em;margin-bottom:26px;color:#e6ebf0}
 .marca .m-nome{font-size:clamp(22px,2.9vw,38px);font-weight:500;letter-spacing:.14em;line-height:1.15}
 .marca .m-soc{font-size:clamp(12px,1.25vw,16px);font-weight:400;letter-spacing:.16em;color:#c4d0de;margin-top:8px}
 .marca .m-area{font-size:clamp(14px,1.5vw,19px);font-weight:700;letter-spacing:.12em;line-height:1.35;margin-top:16px}
-@media(max-width:600px){.marca{padding:20px 14px 18px}.marca a{gap:14px}.marca .m-logo{height:78px}.marca .m-txt{padding-left:14px}.marca .m-deus{font-size:9px;margin-bottom:6px}.marca .m-nome{font-size:15px;letter-spacing:.06em}.marca .m-soc{font-size:8.5px;letter-spacing:.05em;margin-top:4px}.marca .m-area{font-size:10px;letter-spacing:.06em;margin-top:8px}}
+@media(max-width:600px){.marca{padding:20px 14px 18px}.marca a{column-gap:10px;flex-wrap:wrap}.marca .m-logo{height:62px}.marca .m-txt{padding-left:10px}.marca .m-deus{font-size:10px;margin-bottom:14px}.marca .m-nome{font-size:12.5px;letter-spacing:.04em;white-space:nowrap}.marca .m-soc{font-size:7.2px;letter-spacing:.02em;margin-top:4px;white-space:nowrap}.marca .m-area{font-size:9px;letter-spacing:.04em;margin-top:6px}}
 .bar{justify-content:center}.bar .brand{margin-right:auto}.brand img.logo{height:32px;width:auto}
 /* marca d'água tipo folha timbrada */
 .hero{position:relative;overflow:hidden}.hero>.wrap{position:relative;z-index:1}
