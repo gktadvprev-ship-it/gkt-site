@@ -176,3 +176,12 @@ picture.foto{display:block}picture.foto img{display:block;width:100%;height:auto
 .assina{display:grid;grid-template-columns:170px minmax(0,1fr);gap:22px;align-items:center;margin-top:40px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:20px}
 .assina img{display:block;width:100%;height:auto;border-radius:10px}.assina p{margin:0 0 .6em;font-size:15.5px}.assina p:last-child{margin:0}
 @media(max-width:600px){.duo,.prose .steps{grid-template-columns:minmax(0,1fr)}.fig{padding:18px 16px}.prose .steps li{display:grid;grid-template-columns:36px minmax(0,1fr);gap:0 14px}.prose .steps li::before{grid-row:1/3;margin:0}.assina{grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:start}}
+.linha{list-style:none;margin:0;padding:0;position:relative}
+.prose .linha li{position:relative;margin:0;padding:0 0 18px 30px;font-size:15.8px;line-height:1.5}
+.linha li::before{content:"";position:absolute;left:5px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:3px solid light-dark(#16294a,#9cc0e6)}
+.linha li::after{content:"";position:absolute;left:10px;top:21px;bottom:-4px;width:2px;background:var(--line)}
+.linha li:last-child::after{display:none}.prose .linha li:last-child{padding-bottom:0}
+.linha li b{display:block}.linha li span{color:var(--muted)}
+.linha li.aberto::before{border-color:var(--accent);background:var(--accent)}
+.linha li.aberto{background:light-dark(#eef3f9,#18263a);border-radius:10px;padding:10px 12px 10px 30px;margin:0 0 18px}
+.linha li.aberto::after{top:30px}
